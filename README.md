@@ -4,6 +4,16 @@
 
 当前版本：**v0.3.8**（2026-12-06）· 安装包见 [Releases](../../releases)
 
+## 界面长这样
+
+| 聊天（真实问答） | 工作模式 | 模型与单价 | 支付宝充值 |
+|---|---|---|---|
+| ![聊天](screenshot-chat.png) | ![工作模式](screenshot-work-mode.png) | ![模型与单价](screenshot-models.png) | ![充值](screenshot-wallet.png) |
+
+| 定时任务 | 子 Agent 市场 | 插件市场 | 外部 Agent 接入 |
+|---|---|---|---|
+| ![定时任务](screenshot-tasks.png) | ![子 Agent 市场](screenshot-subagent.png) | ![插件市场](screenshot-plugins.png) | ![外部 Agent](screenshot-agent.png) |
+
 ---
 
 ## 它能做什么
